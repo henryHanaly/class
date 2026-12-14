@@ -65,7 +65,7 @@ Backend only, no frontend container: `docker compose up --build db redis api`.
 Run your own Postgres 16 and Redis 7, then:
 
 ```bash
-createdb ottodot
+createdb name
 # edit .env, for example:
 #   DATABASE_URL=postgresql://<user>:<pass>@localhost:5432/ottodot?schema=public
 #   REDIS_URL=redis://localhost:6379
